@@ -1,0 +1,17 @@
+name: Factions
+main: org.powernukkitx.factionsplugin.FactionsPlugin
+version: "1.0.0"
+api: [ "3.0.0" ]
+load: POSTWORLD
+author: 2kMcFloat
+description: A simple faction plugin - create, join, invite, claim and manage factions with economy and bounty system.
+prefix: "Factions"
+
+permissions:
+  factions.command.f:
+    description: Allows use of the /f faction command
+    default: true
+
+  factions.admin:
+    description: Allows use of admin-only faction subcommands
+    default: op
